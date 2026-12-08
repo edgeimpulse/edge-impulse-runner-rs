@@ -622,7 +622,7 @@ checksum = "d0881ea181b1df73ff77ffaaf9c7544ecc11e82fba9b5f27b262a3c73a332555"
 [[package]]
 name = "edge-impulse-ffi-rs"
 version = "0.1.0"
-source = "git+https://github.com/edgeimpulse/edge-impulse-ffi-rs.git?rev=81ff65c#81ff65c15f15657c609fdbcc8788b5015648cac3"
+source = "git+https://github.com/edgeimpulse/edge-impulse-ffi-rs.git?rev=bc1c2ba#bc1c2ba917a8a787b1630adce0d3cf001a5ed9b7"
 dependencies = [
  "bindgen",
  "cc",
